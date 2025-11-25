@@ -10,8 +10,8 @@ from wtforms import(
 
 from wtforms.validators import DataRequired
 #getting the data
-train = pd.read_csv(r"data\train.csv")
-val = pd.read_csv(r"data\val.csv")
+train = pd.read_csv(r"data/train.csv")
+val = pd.read_csv(r"data/val.csv")
 X_data=pd.concat([train,val],axis=0).drop(columns="price") 
 
 
